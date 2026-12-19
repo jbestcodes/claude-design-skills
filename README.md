@@ -31,5 +31,5 @@ disable-model-invocation: true
 
 ## Credits and licences
 
-- impeccable 4.1.3 by Paul Bakaus, Apache License 2.0 (`skills/impeccable/LICENSE`).
+- impeccable 4.13.16 by Paul Bakaus, Apache License 2.0 (`skills/impeccable/LICENSE`).
 - humanizer 3.1.0 by Siqi Chen (https://github.com/blader/humanizer), MIT License (`skills/humanizer/LICENSE`). Packaged here as a skill that runs only when typed.
